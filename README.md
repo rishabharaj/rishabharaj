@@ -23,7 +23,7 @@
 ```yaml
 🏷️  Name      : Rishabharaj Sharma
 📍  Location  : Indore, MP, India 🇮🇳
-🎓  Education : B.E. IT @ IET DAVV (6th Sem)
+🎓  Education : B.E. IT @ IET DAVV (7th Sem)
 🌐  Portfolio : www.rishabh.rocks
 📧  Email     : rishabharaj4you@gmail.com
 ```
