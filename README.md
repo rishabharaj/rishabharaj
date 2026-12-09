@@ -56,7 +56,7 @@
 | **Database** | <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase&theme=dark" height="40" /> <img src="https://img.shields.io/badge/ChromaDB-1E1E2E?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PGVsbGlwc2UgY3g9IjE1LjUiIGN5PSIxMiIgcng9IjYuNSIgcnk9IjUuNSIgZmlsbD0iI0ZGNjQ0NSIvPjxlbGxpcHNlIGN4PSI4LjUiIGN5PSIxMiIgcng9IjYuNSIgcnk9IjUuNSIgZmlsbD0iIzM1OThEQiIgZmlsbC1vcGFjaXR5PSIwLjg1Ii8+PC9zdmc+" height="40" /> |
 | **AI/ML** |  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" height="40" /> <img src="https://raw.githubusercontent.com/numpy/numpy/main/branding/logo/primary/numpylogo.svg" height="40" /> <img src="https://img.shields.io/badge/pandas-25088F?style=for-the-badge&logo=pandas&logoColor=white" height="40" /> |
 | **Mobile** | <img src="https://skillicons.dev/icons?i=flutter,java&theme=dark" height="40" /> |
-| **DevOps & Tools** | <img src="https://skillicons.dev/icons?i=git,docker,vscode,linux,gcp&theme=dark" height="40" /> <img src="https://cdn.jsdelivr.net/gh/marwin1991/profile-technology-icons/icons/kali_linux.png" height="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="40" /> |
+| **DevOps & Tools** | <img src="https://skillicons.dev/icons?i=aws,git,docker,vscode,linux,gcp&theme=dark" height="40" /> <img src="https://cdn.jsdelivr.net/gh/marwin1991/profile-technology-icons/icons/kali_linux.png" height="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="40" /> |
 
 </div>
 
