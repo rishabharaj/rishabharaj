@@ -5,7 +5,7 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&multiline=false&repeat=true&random=false&width=650&height=45&lines=%F0%9F%91%8B+Hey+there!+I'm+Rishabharaj;%F0%9F%92%BB+Full+Stack+Dev+%7C+%F0%9F%93%88+Algo+Trader;%F0%9F%A4%96+AI+%26+Automation+Enthusiast" alt="Typing SVG" />
   </a>
   <br/>
-  <a href="https://www.rishabh.rocks/">
+  <a href="https://rishabharaj.is-a.dev/">
     <img src="https://img.shields.io/badge/🌐_Visit_My_Portfolio-6C63FF?style=for-the-badge&logoColor=white" />
   </a>
   &nbsp;
