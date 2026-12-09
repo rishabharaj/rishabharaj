@@ -24,7 +24,7 @@
 🏷️  Name      : Rishabharaj Sharma
 📍  Location  : Indore, MP, India 🇮🇳
 🎓  Education : B.E. IT @ IET DAVV (7th Sem)
-🌐  Portfolio : www.rishabh.rocks
+🌐  Portfolio : rishabharaj.is-a.dev
 📧  Email     : rishabharaj4you@gmail.com
 ```
 
